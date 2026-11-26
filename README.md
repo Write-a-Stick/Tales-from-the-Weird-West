@@ -19,6 +19,6 @@ Emma was content helping her dad run their ordinary little inn - at least until 
 
     3. I used AI as an editor and bouncing board, but all ideas and writing are mine alone. Mostly, read point 4.
     
-    4.Tons of credits to my wonderful partner for running the RPG this story is based off.
+    4. Loosely based on a tabletop RPG I played once.
 
 
